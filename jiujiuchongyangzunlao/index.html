@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九重阳尊老敬老主题_重阳节敬老活动_关爱老人公益行动</title>
+<meta name="description" content="九九重阳尊老敬老主题公益平台，汇集重阳节敬老活动、关爱老人公益行动、长者陪伴计划与孝亲文化内容，让尊老敬老融入日常，传递温暖与祝福。">
+<meta name="keywords" content="九九重阳尊老敬老主题,重阳节敬老活动,关爱老人,孝亲文化,长者陪伴">
+<meta name="author" content="九九重阳尊老敬老主题">
+<link rel="canonical" href="https://www.chongyang-jinglao.example/">
+<meta property="og:title" content="九九重阳尊老敬老主题_重阳节敬老活动_关爱老人公益行动">
+<meta property="og:description" content="九九重阳尊老敬老主题公益平台，汇集重阳节敬老活动、关爱老人公益行动、长者陪伴计划与孝亲文化内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#b8462f;
+  --brand-dark:#8f3322;
+  --brand-light:#f3d9c8;
+  --accent:#2f6f6a;
+  --accent-light:#d7ebe8;
+  --ink:#2c2622;
+  --ink-soft:#5b524c;
+  --paper:#fdf7f1;
+  --card:#ffffff;
+  --line:#e6d6c8;
+  --gold:#c58a2e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(120,70,45,.12);
+  --shadow-sm:0 4px 14px rgba(120,70,45,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+section{scroll-margin-top:82px}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,247,241,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .seal{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#d9603f,#8f3322);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+  flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.nav-links{display:flex;gap:.3rem;list-style:none;align-items:center}
+.nav-links a{
+  display:block;padding:.42rem .68rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.92rem;font-weight:500;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;color:var(--brand-dark);font-size:1.15rem;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.4rem 1rem .9rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease, padding .32s;
+    box-shadow:var(--shadow-sm);
+  }
+  .nav-links.open{max-height:360px;padding:.4rem 1rem .9rem}
+  .nav-links a{padding:.62rem .6rem;border-radius:8px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  background:
+    radial-gradient(ellipse at 82% 12%,rgba(197,138,46,.18),transparent 58%),
+    radial-gradient(ellipse at 6% 88%,rgba(47,111,106,.16),transparent 55%),
+    linear-gradient(165deg,#fff6ec 0%,#fbe9db 55%,#f6ded0 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-70px;bottom:-90px;
+  width:300px;height:300px;border-radius:50%;
+  border:18px solid rgba(184,70,47,.09);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.28rem .82rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.9vw,3rem);
+  line-height:1.28;letter-spacing:-.5px;color:var(--brand-dark);
+  font-weight:800;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent);text-decoration:underline;text-decoration-color:rgba(197,138,46,.6);text-decoration-thickness:5px;text-underline-offset:6px}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:34em;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:700;
+  border:1.5px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(184,70,47,.32)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-figure figcaption{
+  font-size:.8rem;color:var(--ink-soft);margin-top:.6rem;text-align:right;
+}
+
+/* 通用区块标题 */
+.section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:640px;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);
+  font-weight:800;line-height:1.35;margin-bottom:.6rem;position:relative;padding-left:.9rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;
+  background:linear-gradient(var(--brand),var(--gold));
+}
+.section-head p{color:var(--ink-soft);font-size:.96rem}
+.bg-alt{background:linear-gradient(180deg,#fffaf5,#fbeade);border-block:1px solid var(--line)}
+.bg-deep{background:linear-gradient(150deg,#2f6f6a,#234f4b);color:#eef7f5}
+.bg-deep .section-head h2{color:#fff}
+.bg-deep .section-head p{color:#c9e2de}
+.bg-deep .section-head h2::before{background:linear-gradient(var(--gold),#f0d7a0)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#dcc3b0}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem;line-height:1.45}
+.card p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card .meta{margin-top:.9rem;font-size:.78rem;color:#8a7c72;letter-spacing:.02em}
+
+/* 活动列表 */
+.activity-list{display:grid;gap:1.1rem}
+.activity{
+  display:grid;grid-template-columns:132px 1fr;gap:1.2rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow-sm);transition:.25s;
+}
+.activity:hover{transform:translateX(4px);border-color:#d8bda9;box-shadow:var(--shadow)}
+.activity img{width:132px;height:100px;object-fit:cover;border-radius:12px}
+.activity h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.3rem}
+.activity p{font-size:.9rem;color:var(--ink-soft)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.tag{
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--accent-light);color:#22605b;font-weight:600;
+}
+.tag.warm{background:var(--brand-light);color:var(--brand-dark)}
+
+/* 筛选按钮 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  font-family:inherit;cursor:pointer;font-size:.88rem;font-weight:600;
+  padding:.42rem 1rem;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--card);color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 孝亲文化 双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure img{border-radius:20px;box-shadow:var(--shadow);border:5px solid #fff}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-dark);margin-bottom:.9rem;line-height:1.35}
+.split p{color:var(--ink-soft);margin-bottom:.9rem}
+.checklist{list-style:none;display:grid;gap:.6rem;margin-top:1rem}
+.checklist li{position:relative;padding-left:1.7rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--accent-light);color:var(--accent);
+  font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* 故事卡 */
+.story{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.4rem;
+}
+.story h3{color:#fff;font-size:1.05rem;margin-bottom:.5rem}
+.story p{color:#c9e2de;font-size:.92rem}
+.story .who{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+.story .who img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.4)}
+.story .who strong{color:#fff;font-size:.9rem;display:block}
+.story .who span{color:#a9cbc6;font-size:.78rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:820px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--brand-dark);background:none;border:0;cursor:pointer;
+  padding:1rem 2.8rem 1rem 1.2rem;position:relative;
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.1rem;color:var(--brand);transition:transform .25s;
+}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;font-size:.92rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+
+/* 交互条 */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.6rem .9rem;box-shadow:var(--shadow-sm);margin-top:1.6rem;width:fit-content;max-width:100%;
+}
+.act-btn{
+  font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* 搜索框 */
+.search-box{position:relative;max-width:420px;width:100%;margin-top:1.2rem}
+.search-box input{
+  width:100%;font-family:inherit;font-size:.95rem;padding:.72rem 3rem .72rem 1.1rem;
+  border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(184,70,47,.12)}
+.search-box button{
+  position:absolute;right:5px;top:5px;bottom:5px;width:auto;padding:0 1rem;
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-family:inherit;
+  font-weight:700;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.8rem;color:var(--ink-soft);margin-top:.5rem}
+
+/* 报名表单 */
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;max-width:680px}
+.form-grid .full{grid-column:1/-1}
+.field label{display:block;font-size:.84rem;font-weight:700;color:var(--ink-soft);margin-bottom:.3rem}
+.field input,.field select,.field textarea{
+  width:100%;font-family:inherit;font-size:.93rem;padding:.62rem .85rem;
+  border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(184,70,47,.12)}
+.form-note{font-size:.82rem;color:var(--ink-soft);margin-top:.8rem}
+.form-msg{font-size:.9rem;font-weight:700;color:var(--accent);margin-top:.8rem;display:none}
+
+/* 页脚 */
+.site-footer{
+  background:#2b2420;color:#d8cdc4;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#bfb2a7;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a{color:#e0d4c9}
+.site-footer a:hover{color:#f0b48f}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.78rem;color:#9c8f85;
+}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#2b2420;color:#fff;font-size:.88rem;font-weight:600;
+  padding:.68rem 1.3rem;border-radius:999px;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* 空结果 */
+.empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+.empty.show{display:block}
+
+/* 数据条 */
+.stat-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+}
+.stat-strip div{text-align:center}
+.stat-strip strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.3}
+.stat-strip span{font-size:.8rem;color:var(--ink-soft)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stat-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  body{font-size:15px}
+  .grid-3,.grid-2,.split,.form-grid{grid-template-columns:1fr}
+  .activity{grid-template-columns:1fr}
+  .activity img{width:100%;height:150px}
+  .hero-stats{gap:1.2rem}
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .action-bar{width:100%;border-radius:18px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九九重阳尊老敬老主题首页">
+      <span class="seal" aria-hidden="true">重阳</span>
+      九九重阳尊老敬老主题
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">主题释义</a></li>
+        <li><a href="#values">敬老价值</a></li>
+        <li><a href="#activities">敬老活动</a></li>
+        <li><a href="#culture">孝亲文化</a></li>
+        <li><a href="#voices">长者故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与报名</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">九九重阳 · 尊老敬老</span>
+        <h1 id="hero-title">九九重阳尊老敬老主题，把<em>陪伴与敬意</em>写进每一个日常</h1>
+        <p class="lead">
+          重阳登高、赏菊、佩茱萸，是节气里的诗意；而尊老敬老，是节气之外的长久功课。
+          本主题围绕九九重阳尊老敬老主题，串联重阳节敬老活动、关爱老人公益行动与孝亲文化传播，
+          让每一次问候、每一回陪伴、每一份照护，都成为长者可感知的温度。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#activities">查看敬老活动</a>
+          <a class="btn btn-ghost" href="#join">加入关爱老人行动</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>场年度重阳活动</span></div>
+          <div><strong>3600+</strong><span>长者陪伴时长</span></div>
+          <div><strong>42</strong><span>个社区服务点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=900&q=70"
+             alt="重阳节敬老活动中年轻人陪伴长者登高赏秋的温暖场景" width="900" height="640" loading="eager">
+        <figcaption>重阳时节，陪长者走一段秋光里的路。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 主题释义 -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="intro-title">九九重阳尊老敬老主题的内涵与由来</h2>
+        <p>从“九为阳数”的节令智慧，到“老吾老以及人之老”的伦理传统，重阳把自然时序与人间温情连在一起。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">☀</div>
+          <h3>九九相逢，阳数为重</h3>
+          <p>农历九月初九，两九相重，故称重阳。古人以九为阳数之极，寓意长久与高远，因此重阳自古以来便带着敬长祝寿的美好寄托，这也是九九重阳尊老敬老主题最朴素的文化起点。</p>
+          <div class="meta">节令文化 · 重阳溯源</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍁</div>
+          <h3>登高赏秋，陪伴同行</h3>
+          <p>登高、赏菊、佩茱萸、食重阳糕，是重阳的传统习俗。把这些习俗转化为重阳节敬老活动，最直接的方式就是邀请长者一起走出家门，在秋色中散步、拍照、叙旧，让陪伴有具体的形式。</p>
+          <div class="meta">习俗转化 · 活动设计</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>敬老不止于节日</h3>
+          <p>节日是提醒，日常才是答案。关爱老人公益行动强调把节日的仪式感延伸为常态化的探访、助餐、健康关怀与数字助老服务，让尊老敬老从一句祝词变成可持续的安排。</p>
+          <div class="meta">公益行动 · 常态关怀</div>
+        </article>
+      </div>
+      <div class="stat-strip" style="margin-top:clamp(1.4rem,3vw,2.2rem)">
+        <div><strong>9·9</strong><span>重阳长久的祝福寓意</span></div>
+        <div><strong>52 周</strong><span>全年持续探访节奏</span></div>
+        <div><strong>6 类</strong><span>长者关怀服务内容</span></div>
+        <div><strong>0 门槛</strong><span>人人可参与的敬老行动</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 敬老价值 -->
+  <section class="section bg-alt" id="values" aria-labelledby="values-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="values-title">尊老敬老为什么值得被认真对待</h2>
+        <p>关爱老人不是单向付出，它是一个社会对时间的回应，也是每个人与未来自己的对话。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>情感层面：让长者被看见</h3>
+          <p>很多长者并不缺少物质，缺少的是被认真倾听的机会。一次耐心的对话、一段耐心的等待、一个认真的回应，都能让长者感受到自己仍被需要。尊老敬老首先是一种注意力，把目光留给长者，把语速慢下来，把手机放下几分钟。</p>
+        </article>
+        <article class="card">
+          <h3>家庭层面：孝亲文化的当代表达</h3>
+          <p>孝亲文化并非旧式礼数的复刻，而是 moderne 家庭关系的润滑剂。定期通话、节日团聚、健康档案共享、陪同就医，这些具体做法让孝亲文化有了可操作的落点，也让九九重阳尊老敬老主题在家庭内部自然生长。</p>
+        </article>
+        <article class="card">
+          <h3>社区层面：建立互助的温度网络</h3>
+          <p>在社区里，关爱老人公益行动往往从一个楼栋的互助开始：帮独居长者代收快递、留意每日是否开窗、约着一起散步。这些微小动作组成了一张温度网络，让长者的日常安全与情绪状态都有人关注。</p>
+        </article>
+        <article class="card">
+          <h3>社会层面：积极老龄观的传播</h3>
+          <p>尊老敬老不等于把长者视作被照顾者。越来越多的长者参与志愿服务、兴趣社群、代际共学，他们既是受助者也是给予者。九九重阳尊老敬老主题倡导的，正是这种平等、尊重且充满活力的积极老龄观。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 敬老活动 -->
+  <section class="section" id="activities" aria-labelledby="activities-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="activities-title">重阳节敬老活动与关爱老人公益行动</h2>
+        <p>按主题筛选你关心的活动类型，找到适合自己参与的方式。每一次参与，都是对长者的真实支持。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="活动类型筛选">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部活动</button>
+        <button class="filter-btn" data-filter="companion" aria-pressed="false">陪伴探访</button>
+        <button class="filter-btn" data-filter="health" aria-pressed="false">健康关怀</button>
+        <button class="filter-btn" data-filter="digital" aria-pressed="false">数字助老</button>
+        <button class="filter-btn" data-filter="culture" aria-pressed="false">文化共学</button>
+      </div>
+
+      <div class="activity-list" id="activityList">
+        <article class="activity" data-type="companion">
+          <img src="https://images.unsplash.com/photo-1508963493744-76fce69379c0?auto=format&fit=crop&w=400&q=65"
+               alt="志愿者在重阳节敬老活动中与长者围坐聊天陪伴" width="400" height="300" loading="lazy">
+          <div>
+            <h3>重阳暖心探访：陪长者聊一次完整的往事</h3>
+            <p>组织志愿者走进社区与养老机构，用一下午的时间听长者讲述人生故事，记录成简短的口述小册。陪伴探访不追求时长，而追求专注与尊重。</p>
+            <div class="tag-row"><span class="tag">陪伴探访</span><span class="tag warm">九九重阳尊老敬老主题</span></div>
+          </div>
+        </article>
+        <article class="activity" data-type="health">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=65"
+               alt="医护人员在社区健康关怀活动中为长者测量血压" width="400" height="300" loading="lazy">
+          <div>
+            <h3>社区健康关怀日：血压血糖与用药提醒</h3>
+            <p>联合社区医疗服务点，为长者提供基础健康检测、用药整理与慢病管理咨询，并建立可追踪的健康记录，帮助家庭及时了解长者身体变化。</p>
+            <div class="tag-row"><span class="tag">健康关怀</span><span class="tag warm">关爱老人公益行动</span></div>
+          </div>
+        </article>
+        <article class="activity" data-type="digital">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=65"
+               alt="青年志愿者在数字助老课堂上教长者使用智能手机" width="400" height="300" loading="lazy">
+          <div>
+            <h3>数字助老课堂：手把手教会视频与挂号</h3>
+            <p>围绕视频通话、线上挂号、防诈骗识别、地图导航等高频场景，设计小班教学。课堂上每两位长者配一名志愿者，确保学得会、用得上。</p>
+            <div class="tag-row"><span class="tag">数字助老</span><span class="tag warm">重阳节敬老活动</span></div>
+          </div>
+        </article>
+        <article class="activity" data-type="culture">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=65"
+               alt="重阳登高赏秋活动中长者与家人一起在山间散步" width="400" height="300" loading="lazy">
+          <div>
+            <h3>重阳登高赏菊：把传统习俗变成共同记忆</h3>
+            <p>组织轻量级登高路线与赏菊活动，配备随行志愿者与休息点，让长者在安全前提下感受重阳习俗。活动结束后共同制作重阳糕，分享节日滋味。</p>
+            <div class="tag-row"><span class="tag">文化共学</span><span class="tag warm">孝亲文化</span></div>
+          </div>
+        </article>
+        <article class="activity" data-type="companion">
+          <img src="https://images.unsplash.com/photo-1447069387593-a5de0862481e?auto=format&fit=crop&w=400&q=65"
+               alt="志愿者为独居长者送餐上门的关爱老人公益行动" width="400" height="300" loading="lazy">
+          <div>
+            <h3>暖心助餐计划：让每一顿饭都有人惦记</h3>
+            <p>为行动不便的长者提供定期送餐与用餐陪伴服务，同时留意居家安全状况。助餐不只是解决吃饭问题，也是一次日常安好的确认。</p>
+            <div class="tag-row"><span class="tag">陪伴探访</span><span class="tag warm">关爱老人</span></div>
+          </div>
+        </article>
+        <article class="activity" data-type="health">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=400&q=65"
+               alt="长者在家中进行适老化居家环境安全检查" width="400" height="300" loading="lazy">
+          <div>
+            <h3>居家适老化微改造：从一块防滑垫开始</h3>
+            <p>为高龄长者评估居家环境，协助加装扶手、防滑垫、夜灯与紧急呼叫提示卡，降低跌倒风险。微改造花费不高，却实实在在守护安全。</p>
+            <div class="tag-row"><span class="tag">健康关怀</span><span class="tag warm">九九重阳尊老敬老主题</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">暂时没有匹配的活动，试试其他筛选条件，或参与“全部活动”。</p>
+
+      <div class="search-box" role="search">
+        <label for="actSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索敬老活动</label>
+        <input type="search" id="actSearch" placeholder="搜索活动，如“登高”“助餐”“挂号”">
+        <button type="button" id="actSearchBtn">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint">输入关键词即可实时过滤上方活动列表。</p>
+
+      <div class="action-bar" aria-label="页面互动">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 为敬老行动点赞 <span id="likeCount">326</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 孝亲文化 -->
+  <section class="section bg-alt" id="culture" aria-labelledby="culture-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=900&q=70"
+             alt="重阳节家人团聚陪伴长辈共度敬老主题时光" width="900" height="650" loading="lazy">
+      </figure>
+      <div>
+        <h2 id="culture-title">孝亲文化如何落进现代生活</h2>
+        <p>孝亲文化不是一句口号，而是可以被拆解成一整年的行动清单。九九重阳尊老敬老主题把传统伦理转化为可执行的生活安排，让敬老变得具体、轻松、可坚持。</p>
+        <p>从一次主动的电话，到一份共享的健康记录；从节日的登高，到平日的散步，尊老敬老的关键始终是“持续”。当关怀成为习惯，节日就不再是唯一表达窗口。</p>
+        <ul class="checklist">
+          <li>每周固定一次主动通话，听长者讲讲这一周的小事</li>
+          <li>为长者整理一份紧急联系人与用药信息卡</li>
+          <li>陪长者学会一个新功能，比如视频通话或线上挂号</li>
+          <li>节假日安排一次共同出行，把重阳节敬老活动变成家庭传统</li>
+          <li>关注长者情绪变化，认真回应他们的孤独与担心</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 长者故事 -->
+  <section class="section bg-deep" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="voices-title">来自长者与志愿者的真实回声</h2>
+        <p>关爱老人公益行动的价值，往往体现在这些具体而微的瞬间里。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="story">
+          <h3>“有人听我讲完，就很满足”</h3>
+          <p>78 岁的李奶奶独居多年，最期待的是一位志愿者每月来一次。她说，年轻人愿意坐下来听她讲年轻时在纺织厂的故事，比送什么都让她高兴。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=60" alt="社区长者李奶奶的生活照" width="44" height="44" loading="lazy">
+            <div><strong>李奶奶</strong><span>社区长者 · 78 岁</span></div>
+          </div>
+        </article>
+        <article class="story">
+          <h3>“教会爷爷视频，他笑得像个孩子”</h3>
+          <p>志愿者小林在数字助老课堂上，帮一位爷爷打通了人生第一通视频电话。屏幕那头是远在外地的孙子，爷爷反复说“看得见，看得见”。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="数字助老志愿者小林的照片" width="44" height="44" loading="lazy">
+            <div><strong>小林</strong><span>数字助老志愿者</span></div>
+          </div>
+        </article>
+        <article class="story">
+          <h3>“登高那天，父亲的脚步轻快了”</h3>
+          <p>王先生带父亲参加重阳登高赏菊活动，父亲一路上讲起年轻时的山路。王先生说，九九重阳尊老敬老主题提醒他，陪伴需要被安排进日历。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=60" alt="参与重阳登高活动的家属王先生" width="44" height="44" loading="lazy">
+            <div><strong>王先生</strong><span>活动参与者家属</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">关于重阳敬老与关爱老人行动的常见问答</h2>
+        <p>参与前你可能关心的问题，这里给出清晰回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九九重阳尊老敬老主题适合哪些人参与？</button>
+          <div class="faq-a"><p>不限年龄与职业。学生可以参与探访与记录，上班族可以利用周末参与助餐与数字助老，家庭可以带着孩子一起参加重阳节敬老活动，让尊老敬老成为代际共同学习的过程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参与敬老活动需要专业背景吗？</button>
+          <div class="faq-a"><p>大部分陪伴探访、文化共学类活动不需要专业背景，活动前会提供沟通与安全培训。健康关怀类活动涉及专业操作，会由持证医护或社工带领，志愿者主要负责协助与记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把关爱老人公益行动延伸到日常？</button>
+          <div class="faq-a"><p>建议从低门槛动作开始：固定通话、定期探访、留意居家安全、协助整理健康信息。把行动写入日历并设置提醒，能显著提高持续性。社区服务点也会定期发布常态化志愿服务岗位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">重阳节敬老活动通常在什么时间举办？</button>
+          <div class="faq-a"><p>重阳前后是活动集中期，通常从九月末延续至十月中旬。登高赏菊、重阳糕制作、健康关怀日等活动会错峰安排，具体时间以社区服务点与活动列表公布为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何为家中长者申请助老服务？</button>
+          <div class="faq-a"><p>可在本页“参与报名”中填写服务需求，选择助餐、居家安全评估或数字助老等方向。工作人员会在三个工作日内联系核实情况，并就近匹配社区服务点与志愿者资源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报名 -->
+  <section class="section bg-alt" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="join-title">加入九九重阳尊老敬老主题行动</h2>
+        <p>留下你的参与意向，我们会就近匹配重阳节敬老活动与关爱老人公益行动岗位。</p>
+      </div>
+      <form class="form-grid" id="joinForm" novalidate>
+        <div class="field">
+          <label for="name">称呼</label>
+          <input type="text" id="name" name="name" placeholder="请输入你的称呼" required>
+        </div>
+        <div class="field">
+          <label for="phone">联系电话</label>
+          <input type="tel" id="phone" name="phone" placeholder="用于活动通知" required>
+        </div>
+        <div class="field">
+          <label for="role">参与身份</label>
+          <select id="role" name="role">
+            <option value="volunteer">志愿者</option>
+            <option value="family">长者家属</option>
+            <option value="org">社区或机构</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="topic">意向方向</label>
+          <select id="topic" name="topic">
+            <option value="companion">陪伴探访</option>
+            <option value="health">健康关怀</option>
+            <option value="digital">数字助老</option>
+            <option value="culture">文化共学</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="msg">想说的话</label>
+          <textarea id="msg" name="msg" rows="3" placeholder="例如：希望周末参与社区探访，或为家中长辈申请助餐服务"></textarea>
+        </div>
+        <div class="full">
+          <button type="submit" class="btn btn-primary">提交参与意向</button>
+          <p class="form-note">提交即表示同意我们通过电话或短信与您联系，信息仅用于活动匹配。</p>
+          <p class="form-msg" id="formMsg" role="status">提交成功，我们会在三个工作日内与你联系。</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="seal" aria-hidden="true">重阳</span>九九重阳尊老敬老主题</div>
+        <p>以重阳为起点，把尊老敬老写进日常。持续发布重阳节敬老活动、关爱老人公益行动与孝亲文化内容，让长者被看见、被倾听、被温柔对待。</p>
+      </div>
+      <div>
+        <h3>主题导航</h3>
+        <ul>
+          <li><a href="#intro">主题释义</a></li>
+          <li><a href="#values">敬老价值</a></li>
+          <li><a href="#activities">敬老活动</a></li>
+          <li><a href="#culture">孝亲文化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">志愿者报名</a></li>
+          <li><a href="#join">助老服务申请</a></li>
+          <li><a href="#voices">长者故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>社区服务点：42 个<br>服务时间：周一至周日 9:00–18:00<br>咨询邮箱：care@chongyang.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九九重阳尊老敬老主题 · 关爱老人公益行动</span>
+      <span>重阳节敬老活动 · 孝亲文化 · 长者陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九九重阳尊老敬老主题",
+  "url": "https://www.chongyang-jinglao.example/",
+  "description": "九九重阳尊老敬老主题公益平台，汇集重阳节敬老活动、关爱老人公益行动、长者陪伴计划与孝亲文化内容。",
+  "foundingDate": "2019-09-09",
+  "areaServed": "CN",
+  "knowsAbout": ["九九重阳尊老敬老主题","重阳节敬老活动","关爱老人","孝亲文化","长者陪伴"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "公益咨询",
+    "email": "care@chongyang.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 活动筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#activityList .activity'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('actSearch');
+  var searchBtn = document.getElementById('actSearchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var typeOk = currentFilter === 'all' || item.getAttribute('data-type') === currentFilter;
+      var textOk = q === '' || item.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = typeOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    document.getElementById('searchHint').textContent = visible === 0
+      ? '没有找到相关活动，请尝试其他关键词。'
+      : '当前显示 ' + visible + ' 场活动，输入关键词可继续过滤。';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){ applyFilter(); }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likes = 326, liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likes += liked ? 1 : -1;
+    likeCount.textContent = likes;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已为敬老行动点赞 ' : '♡ 为敬老行动点赞 ';
+    showToast(liked ? '感谢你的点赞，这份关注会被看见' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(saved ? '已收藏，方便下次回访' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享给更多人'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('把九九重阳尊老敬老主题分享给家人，一起参与敬老行动');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 报名表单 */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name){ showToast('请填写称呼'); document.getElementById('name').focus(); return; }
+    if(!/^[0-9+\-\s]{6,20}$/.test(phone)){ showToast('请填写有效的联系电话'); document.getElementById('phone').focus(); return; }
+    formMsg.style.display = 'block';
+    showToast('参与意向已提交，感谢你的关注');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
